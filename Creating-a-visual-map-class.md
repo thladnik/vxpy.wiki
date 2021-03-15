@@ -1,3 +1,3 @@
-Visual primitive classes are classes which directly subclass `mappapp.core.visual.AbstractVisual`. They are intended as a way to simplify the creation of new visual stimuli by taking care of, for example, transformations into real-world coordinates or setup-specific calibrations in the background.
+Visual maps are classes which directly subclass `mappapp.core.visual.AbstractVisual`. They are intended to simplify the creation of new visual stimuli by taking care of, for example, transformations into real-world coordinates or setup-specific calibrations. They present a way of taking care of most of the more involved OpenGL programming logic or geometric transformations in the background, so that also users with basic programming skills may design their own visual stimuli.
 
 TODO: add example
